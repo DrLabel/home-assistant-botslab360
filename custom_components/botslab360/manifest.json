@@ -1,6 +1,7 @@
 {
   "domain": "botslab360",
   "name": "Botslab 360",
+  "categories": ["appliances_cleaning.cleaning"],
   "codeowners": ["@placix"],
   "config_flow": true,
   "dependencies": ["dhcp"],
